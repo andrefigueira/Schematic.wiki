@@ -1,1 +1,3 @@
-# Installing Schematic
+# Locally
+
+# Globally
