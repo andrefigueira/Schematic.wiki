@@ -1,1 +1,1 @@
-Welcome to the Schematic wiki!
+Welcome to the Schematic wiki! here you'll find documentation on every part of Schematic!
