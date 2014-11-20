@@ -1,3 +1,10 @@
+### Setup
+
+- Configuration files
+- File formats
+- Supported databases
+- Supported file formats
+
 ### Commands
 
 - schematic init
