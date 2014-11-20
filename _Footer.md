@@ -1,3 +1,3 @@
 ***
 
-Maintained by Andre Figueira
+Maintained by Andre Figueira - <www.andrefigueira.com>
