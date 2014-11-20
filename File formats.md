@@ -1,3 +1,6 @@
-Currently there are two formats supported in Schematic, JSON and YAML.
+Currently there are two formats supported in Schematic:
 
-There are currently no other plans to bring in any other format, but if you have any suggestions please add it.
+- json
+- yaml
+
+There are currently no other plans to bring in any other format, but if you have any suggestions please suggest them in the issues section.
