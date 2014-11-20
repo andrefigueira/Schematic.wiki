@@ -22,4 +22,4 @@
 
 - [schematic migrations:execute](https://github.com/andrefigueira/Schematic/wiki/schematic-migrations:execute)
 - [schematic migrations:generate](https://github.com/andrefigueira/Schematic/wiki/schematic-migrations:generate)
-- [schematic migrations:mapping](#)
+- [schematic migrations:mapping](https://github.com/andrefigueira/Schematic/wiki/schematic-migrations:mapping)
