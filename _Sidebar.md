@@ -7,11 +7,11 @@
 
 ### Commands
 
-- [schematic init](#)
-- [schematic self-update](#)
+- [schematic init](https://github.com/andrefigueira/Schematic/wiki/schematic-init)
+- [schematic self-update](https://github.com/andrefigueira/Schematic/wiki/schematic-self-update)
 
 #### Commands: Migrations
 
-- [schematic migrations:execute](#)
-- [schematic migrations:generate](#)
+- [schematic migrations:execute](https://github.com/andrefigueira/Schematic/wiki/schematic-migrations:execute)
+- [schematic migrations:generate](https://github.com/andrefigueira/Schematic/wiki/schematic-migrations:generate)
 - [schematic migrations:mapping](#)
