@@ -9,6 +9,8 @@
 - PHP 5.3.2+
 - Curl
 
+#### Install instructions
+
 Installing Schematic is simple! follow the steps below.
 
 1. Download the compiled version of Schematic to your machine
