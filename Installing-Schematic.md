@@ -1,10 +1,10 @@
-### Pre-requistites:
+#### Pre-requistites:
 
 * You're on a unix based machine, e.g. Linux or Mac
 * If you're on windows you're on your own for now...
 * You have PHP installed on the machine you're running it on
 
-### Requirements
+#### Requirements
 
 Installing Schematic is simple! follow the steps below.
 
