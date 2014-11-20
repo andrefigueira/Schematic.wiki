@@ -5,6 +5,7 @@
 
 - [Installing](https://github.com/andrefigueira/Schematic/wiki/Installing-Schematic)
 - [Configuration files](https://github.com/andrefigueira/Schematic/wiki/Configuration-files)
+- [Database connections](#)
 - [File formats](https://github.com/andrefigueira/Schematic/wiki/File-formats)
 - [Supported databases](https://github.com/andrefigueira/Schematic/wiki/Supported-Databases)
 
