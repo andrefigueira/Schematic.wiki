@@ -1,6 +1,6 @@
 ### Setup
 
-- [Installing](#)
+- [Installing](https://github.com/andrefigueira/Schematic/wiki/Installing-Schematic)
 - [Configuration files](https://github.com/andrefigueira/Schematic/wiki/Configuration-files)
 - [File formats](#)
 - [Supported databases](#)
