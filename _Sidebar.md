@@ -3,7 +3,7 @@
 - [Installing](https://github.com/andrefigueira/Schematic/wiki/Installing-Schematic)
 - [Configuration files](https://github.com/andrefigueira/Schematic/wiki/Configuration-files)
 - [File formats](https://github.com/andrefigueira/Schematic/wiki/File-formats)
-- [Supported databases](#)
+- [Supported databases](https://github.com/andrefigueira/Schematic/wiki/Supported-Databases)
 
 ### Commands
 
