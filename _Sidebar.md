@@ -11,7 +11,7 @@
 
 ### Usage
 
-- [Creating a database](https://github.com/andrefigueira/Schematic/wiki/Creating-a-new-database)
+- [Creating a database](https://github.com/andrefigueira/Schematic/wiki/Creating-a-database)
 
 ### Commands
 
