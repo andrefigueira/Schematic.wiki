@@ -1,7 +1,6 @@
-- About Schematic
-
 ### Setup
 
+- Installing
 - Configuration files
 - File formats
 - Supported databases
