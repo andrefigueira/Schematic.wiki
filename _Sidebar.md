@@ -12,6 +12,7 @@
 ### Usage
 
 - [Creating a database](https://github.com/andrefigueira/Schematic/wiki/Creating-a-database)
+- [Renaming columns](https://github.com/andrefigueira/Schematic/wiki/Renaming-columns)
 
 ### Commands
 
