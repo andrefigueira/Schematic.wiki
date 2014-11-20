@@ -1,4 +1,4 @@
-- [About Schematic](#)
+- [About Schematic](https://github.com/andrefigueira/Schematic/wiki/About-Schematic)
 
 ### Setup
 
