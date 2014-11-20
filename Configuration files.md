@@ -18,6 +18,3 @@ The database driver, e.g. `mysql`, `mssql`, etc...
 
 Path of your schema files, must be global e.g. `/Users/andrefigueira/Projects/Schematic/schemas/`
 
-### Environment files
-
-
