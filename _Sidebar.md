@@ -9,6 +9,10 @@
 - [File formats](https://github.com/andrefigueira/Schematic/wiki/File-formats)
 - [Supported databases](https://github.com/andrefigueira/Schematic/wiki/Supported-Databases)
 
+### Usage
+
+- [Creating a database](https://github.com/andrefigueira/Schematic/wiki/Creating-a-new-database)
+
 ### Commands
 
 - [schematic init](https://github.com/andrefigueira/Schematic/wiki/schematic-init)
