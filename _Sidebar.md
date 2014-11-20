@@ -1,3 +1,5 @@
+- [About Schematic](#)
+
 ### Setup
 
 - [Installing](https://github.com/andrefigueira/Schematic/wiki/Installing-Schematic)
