@@ -23,7 +23,7 @@ Path of your schema files, must be global e.g. `/Users/andrefigueira/Projects/Sc
 For each environment under environments create an array with the host, user and pass e.g.
 
           driver: mysql
-          /Users/andrefigueira/Schematic/schemas/
+          directory: /Users/andrefigueira/Schematic/schemas/
           environments:
                localhost:
                     host: 127.0.0.1
