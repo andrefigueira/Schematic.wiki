@@ -22,4 +22,4 @@ Simply run the following:
 
 		$ schematic migrations:mapping localhost database_name
 
-* Not optional if no .schematic.format file is created!
+\* Not optional if no .schematic.format file is created!
