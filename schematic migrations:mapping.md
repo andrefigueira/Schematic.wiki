@@ -20,4 +20,4 @@ The format is the format you want to generate the schemas in
 
 Simply run the following:
 
-		$ schematic migrations:mapping ~/Projects/Schematic/schemas/ localhost promotions yaml
+		$ schematic migrations:mapping localhost database_name
