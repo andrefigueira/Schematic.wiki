@@ -20,6 +20,6 @@ The format is the format you want to generate the schemas in
 
 Simply run the following:
 
-		$ schematic migrations:mapping localhost database_name
+		schematic migrations:mapping localhost database_name
 
 \* Not optional if no .schematic.format file is created!
