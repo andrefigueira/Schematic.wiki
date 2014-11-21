@@ -15,18 +15,18 @@ Installing Schematic is simple! follow the steps below.
 
 1. Download the compiled version of Schematic to your machine
 
-		$ wget https://github.com/andrefigueira/Schematic/raw/master/schematic.phar
+		wget https://github.com/andrefigueira/Schematic/raw/master/schematic.phar
 	
 2. Set the downloaded `phar` file to executable
 
-		$ chmod +x schematic.phar
+		chmod +x schematic.phar
 		
 3. Move the executable file to your local bin folder
 
-		$ mv schematic.phar /usr/local/bin/schematic
+		mv schematic.phar /usr/local/bin/schematic
 
 Thats it! now just run
 
-		$ schematic
+		schematic
 		
 And you should see the Schematic options appear.
