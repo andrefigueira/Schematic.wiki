@@ -23,7 +23,7 @@ Installing Schematic is simple! follow the steps below.
 		
 3. Move the executable file to your local bin folder
 
-		$ mv schematic.phar /usr/bin/local/schematic
+		$ mv schematic.phar /usr/local/bin/schematic
 
 Thats it! now just run
 
