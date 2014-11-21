@@ -1,4 +1,6 @@
-To generate a new schema file you will use `migrations:generate`
+To generate a new schema file you will use:
+
+          schematic migrations:generate
 
 The generate command will take a sample file and create a new one from it.
 
