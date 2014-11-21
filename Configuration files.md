@@ -18,3 +18,12 @@ The database driver, e.g. `mysql`, `mssql`, etc...
 
 Path of your schema files, must be global e.g. `/Users/andrefigueira/Projects/Schematic/schemas/`
 
+* environments
+
+For each environment under environments create an array with the host, user and pass e.g.
+
+          environments:
+               localhost:
+                    host: 127.0.0.1
+                    user: root
+                    pass: 123
