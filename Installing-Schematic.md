@@ -6,7 +6,7 @@
 
 #### Requirements
 
-- PHP 5.3.2+
+- PHP 5.4.0+
 - Curl
 
 #### Install instructions
